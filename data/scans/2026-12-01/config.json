@@ -1,5 +1,5 @@
 {
-  "asof": "2026-11-24",
+  "asof": "2026-12-01",
   "spec": "v0.5 (search frozen v0.4)",
   "financial_version": "2026-09-14.2",
   "universe": "sp500",
@@ -13,22 +13,22 @@
   "quality_floor_threshold": 60.0,
   "residual_fit": {
     "n": 218,
-    "slope_log_roic": -0.07426956300815707,
+    "slope_log_roic": -0.07276815370960585,
     "dummies": {
-      "ig:Commercial and Professional Services": -0.06083813131251623,
-      "ig:Consumer Services": 0.06921207576096969,
-      "ig:Energy": -0.49715561042828693,
-      "ig:Food Beverage and Tobacco": -0.2790755767440587,
-      "ig:Health Care Equipment and Services": -0.10956979432840007,
-      "ig:Materials": 0.22137048348471222,
-      "ig:Pharmaceuticals Biotechnology and Life Sciences": 0.258013004088713,
-      "ig:Semiconductors and Semiconductor Equipment": 0.7931691462046054,
-      "ig:Software and Services": 0.14589026673843491,
-      "ig:Technology Hardware and Equipment": 0.0962241525251701,
-      "ig:Transportation": 0.052691560589278964,
-      "sector:Communication Services": 0.029563522220093154,
-      "sector:Consumer Discretionary": -0.062105904191606776,
-      "sector:Consumer Staples": 0.03813616814404284
+      "ig:Commercial and Professional Services": -0.06620812576411986,
+      "ig:Consumer Services": 0.07306089542995343,
+      "ig:Energy": -0.47406750400434433,
+      "ig:Food Beverage and Tobacco": -0.29262243969299273,
+      "ig:Health Care Equipment and Services": -0.11526965685601984,
+      "ig:Materials": 0.23369620160168703,
+      "ig:Pharmaceuticals Biotechnology and Life Sciences": 0.25204760740466214,
+      "ig:Semiconductors and Semiconductor Equipment": 0.7532891734920537,
+      "ig:Software and Services": 0.14440780378793627,
+      "ig:Technology Hardware and Equipment": 0.09596910767358353,
+      "ig:Transportation": 0.056099814929176484,
+      "sector:Communication Services": 0.037557493534098665,
+      "sector:Consumer Discretionary": -0.07131325865337548,
+      "sector:Consumer Staples": 0.04280933349298366
     },
     "groups": {
       "ig:Capital Goods": 35,
@@ -88,5 +88,5 @@
     "FLAG_BRAKE_FCF_MARGIN": 0.95,
     "FLAG_BRAKE_ROIC": 0.9
   },
-  "config_hash": "2af51a19bd56"
+  "config_hash": "03c688f44fb8"
 }
