@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-03",
+  "asof": "2026-12-11",
   "spec": "v0.5 (search frozen v0.4)",
   "financial_version": "2026-09-14.2",
   "universe": "sp500",
@@ -9,26 +9,26 @@
     "tickers": null
   },
   "gs10": 0.0495,
-  "universe_version": "2026-12-02",
+  "universe_version": "2026-12-10",
   "quality_floor_threshold": 60.0,
   "residual_fit": {
-    "n": 218,
-    "slope_log_roic": -0.07429181787802586,
+    "n": 215,
+    "slope_log_roic": -0.07131337804981912,
     "dummies": {
-      "ig:Commercial and Professional Services": -0.0938687967546834,
-      "ig:Consumer Services": 0.05142189111317992,
-      "ig:Energy": -0.4822330267401325,
-      "ig:Food Beverage and Tobacco": -0.30832333038768206,
-      "ig:Health Care Equipment and Services": -0.15042151774088838,
-      "ig:Materials": 0.20316218701066974,
-      "ig:Pharmaceuticals Biotechnology and Life Sciences": 0.24439950360984145,
-      "ig:Semiconductors and Semiconductor Equipment": 0.7469237883949319,
-      "ig:Software and Services": 0.13238584875904824,
-      "ig:Technology Hardware and Equipment": 0.0910008077069613,
-      "ig:Transportation": 0.052728236190376,
-      "sector:Communication Services": 0.020287034555553567,
-      "sector:Consumer Discretionary": -0.10436171678248762,
-      "sector:Consumer Staples": 0.022996761470766947
+      "ig:Commercial and Professional Services": -0.044467424132788876,
+      "ig:Consumer Services": 0.0868928041827073,
+      "ig:Food Beverage and Tobacco": -0.29193025607515244,
+      "ig:Health Care Equipment and Services": -0.11455777293800984,
+      "ig:Materials": 0.21198368534446016,
+      "ig:Pharmaceuticals Biotechnology and Life Sciences": 0.25415898382631696,
+      "ig:Semiconductors and Semiconductor Equipment": 0.6833163240583178,
+      "ig:Software and Services": 0.14950603259211587,
+      "ig:Technology Hardware and Equipment": 0.07977789505931364,
+      "ig:Transportation": 0.04683159762645385,
+      "market:MARKET": -0.3548597901087206,
+      "sector:Communication Services": 0.05221663870451835,
+      "sector:Consumer Discretionary": -0.11102745388267252,
+      "sector:Consumer Staples": 0.062226806419386715
     },
     "groups": {
       "ig:Capital Goods": 35,
@@ -41,11 +41,11 @@
       "sector:Consumer Staples": 11,
       "ig:Food Beverage and Tobacco": 11,
       "ig:Transportation": 11,
-      "ig:Pharmaceuticals Biotechnology and Life Sciences": 10,
       "ig:Commercial and Professional Services": 10,
-      "ig:Energy": 9,
+      "ig:Pharmaceuticals Biotechnology and Life Sciences": 9,
       "ig:Consumer Services": 9,
-      "sector:Communication Services": 8
+      "sector:Communication Services": 8,
+      "market:MARKET": 7
     }
   },
   "presets": {
@@ -88,5 +88,5 @@
     "FLAG_BRAKE_FCF_MARGIN": 0.95,
     "FLAG_BRAKE_ROIC": 0.9
   },
-  "config_hash": "7e75b69b64d4"
+  "config_hash": "96447aa1447e"
 }

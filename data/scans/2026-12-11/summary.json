@@ -1,0 +1,26 @@
+{
+  "asof": "2026-12-11",
+  "gs10": 0.0495,
+  "universe_rows": 363,
+  "scored": 260,
+  "floor_threshold": 60.0,
+  "floor_pass": 39,
+  "flag_derated_quality": 2,
+  "flag_beaten": 3,
+  "flagship": [
+    {
+      "ticker": "ADBE",
+      "residual": -1.1792179654369686,
+      "fcf_yield": 0.10972237632712661,
+      "ev_fcf_self_pct": 0.38461538461538464
+    },
+    {
+      "ticker": "ACN",
+      "residual": -0.7614543657562081,
+      "fcf_yield": 0.06947003425784917,
+      "ev_fcf_self_pct": 14.615384615384617
+    }
+  ],
+  "unmapped_subindustries": 0,
+  "scan_dir": "/home/rperez/workspaces/stocks_scanner/data/scans/2026-12-11"
+}
