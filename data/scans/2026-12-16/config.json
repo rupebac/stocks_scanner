@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-09",
+  "asof": "2026-12-16",
   "spec": "v0.5 (search frozen v0.4)",
   "financial_version": "2026-09-14.2",
   "universe": "sp500",
@@ -9,26 +9,26 @@
     "tickers": null
   },
   "gs10": 0.0495,
-  "universe_version": "2026-12-02",
+  "universe_version": "2026-12-10",
   "quality_floor_threshold": 60.0,
   "residual_fit": {
     "n": 215,
-    "slope_log_roic": -0.06511813041047763,
+    "slope_log_roic": -0.0866238718571122,
     "dummies": {
-      "ig:Commercial and Professional Services": -0.06680678676833723,
-      "ig:Consumer Services": 0.07326342772788945,
-      "ig:Food Beverage and Tobacco": -0.2961897528511298,
-      "ig:Health Care Equipment and Services": -0.130061617859919,
-      "ig:Materials": 0.2121384399794841,
-      "ig:Pharmaceuticals Biotechnology and Life Sciences": 0.259641549723009,
-      "ig:Semiconductors and Semiconductor Equipment": 0.6974350290893889,
-      "ig:Software and Services": 0.16058568130459452,
-      "ig:Technology Hardware and Equipment": 0.09301646473415384,
-      "ig:Transportation": 0.04712996042027457,
-      "market:MARKET": -0.3602062290871357,
-      "sector:Communication Services": 0.04189672605831379,
-      "sector:Consumer Discretionary": -0.1191436696494939,
-      "sector:Consumer Staples": 0.06532524820607498
+      "ig:Commercial and Professional Services": -0.04369379526471505,
+      "ig:Consumer Services": 0.07255626798718325,
+      "ig:Food Beverage and Tobacco": -0.29206785419588355,
+      "ig:Health Care Equipment and Services": -0.10296875776939324,
+      "ig:Materials": 0.19351488682077975,
+      "ig:Pharmaceuticals Biotechnology and Life Sciences": 0.2478878253534804,
+      "ig:Semiconductors and Semiconductor Equipment": 0.686613132602084,
+      "ig:Software and Services": 0.15167745556817883,
+      "ig:Technology Hardware and Equipment": 0.127433195423336,
+      "ig:Transportation": 0.04732198811236001,
+      "market:MARKET": -0.3907806108684115,
+      "sector:Communication Services": 0.051645104797093284,
+      "sector:Consumer Discretionary": -0.11186185607654495,
+      "sector:Consumer Staples": 0.06547178898297824
     },
     "groups": {
       "ig:Capital Goods": 35,
@@ -88,5 +88,5 @@
     "FLAG_BRAKE_FCF_MARGIN": 0.95,
     "FLAG_BRAKE_ROIC": 0.9
   },
-  "config_hash": "0f50b3d069ba"
+  "config_hash": "8cd642f0feaf"
 }
