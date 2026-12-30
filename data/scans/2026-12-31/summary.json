@@ -1,20 +1,20 @@
 {
-  "asof": "2026-12-24",
+  "asof": "2026-12-31",
   "gs10": 0.0495,
   "universe_rows": 364,
-  "scored": 261,
+  "scored": 262,
   "floor_threshold": 60.0,
   "floor_pass": 38,
   "flag_derated_quality": 1,
-  "flag_beaten": 1,
+  "flag_beaten": 3,
   "flagship": [
     {
       "ticker": "ADBE",
-      "residual": -1.1647593572309405,
-      "fcf_yield": 0.10915074017695257,
+      "residual": -1.19479941156471,
+      "fcf_yield": 0.11095967300248952,
       "ev_fcf_self_pct": 0.38461538461538464
     }
   ],
   "unmapped_subindustries": 0,
-  "scan_dir": "/home/rperez/workspaces/stocks_scanner/data/scans/2026-12-24"
+  "scan_dir": "/home/rperez/workspaces/stocks_scanner/data/scans/2026-12-31"
 }
