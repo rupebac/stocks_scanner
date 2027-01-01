@@ -1,0 +1,20 @@
+{
+  "asof": "2027-01-02",
+  "gs10": 0.0495,
+  "universe_rows": 364,
+  "scored": 260,
+  "floor_threshold": 60.0,
+  "floor_pass": 38,
+  "flag_derated_quality": 1,
+  "flag_beaten": 2,
+  "flagship": [
+    {
+      "ticker": "ADBE",
+      "residual": -1.183009248088963,
+      "fcf_yield": 0.11072958242587853,
+      "ev_fcf_self_pct": 0.7692307692307693
+    }
+  ],
+  "unmapped_subindustries": 0,
+  "scan_dir": "/home/rperez/workspaces/stocks_scanner/data/scans/2027-01-02"
+}
